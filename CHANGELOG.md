@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.4](https://github.com/compliance-framework/plugin-apt-versions/compare/v0.7.3...v0.7.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update security fixes (gomod) [security] ([#47](https://github.com/compliance-framework/plugin-apt-versions/issues/47)) ([2b2f8f9](https://github.com/compliance-framework/plugin-apt-versions/commit/2b2f8f9ea3b0de43c08b4dcf005171fdc9563b94))
+
 ## [0.7.3](https://github.com/compliance-framework/plugin-apt-versions/compare/v0.7.2...v0.7.3) (2026-12-02)
 
 
