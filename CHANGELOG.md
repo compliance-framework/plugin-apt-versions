@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.4](https://github.com/compliance-framework/plugin-apt-versions/compare/v0.7.3...v0.7.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump agent to v0.10.0 ([#49](https://github.com/compliance-framework/plugin-apt-versions/issues/49)) ([a819dea](https://github.com/compliance-framework/plugin-apt-versions/commit/a819deaa41cefd6f6bea7e96170da7fe8e2180ee))
+* **deps:** update security fixes (gomod) [security] ([#47](https://github.com/compliance-framework/plugin-apt-versions/issues/47)) ([2b2f8f9](https://github.com/compliance-framework/plugin-apt-versions/commit/2b2f8f9ea3b0de43c08b4dcf005171fdc9563b94))
+
 ## [0.7.3](https://github.com/compliance-framework/plugin-apt-versions/compare/v0.7.2...v0.7.3) (2026-12-02)
 
 
